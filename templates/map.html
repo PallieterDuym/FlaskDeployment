@@ -1,0 +1,13 @@
+<html>
+<head>
+    <title>Map</title>
+    <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+    <h1>Map of {{ city }}</h1>
+    <p>Latitude: {{ lat }} | Longitude: {{ lon }}</p>
+    <iframe width="700" height="450"
+        src="https://www.openstreetmap.org/export/embed.html?bbox={{ lon - 0.05 }},{{ lat - 0.03 }},{{ lon + 0.05 }},{{ lat + 0.03 }}&layer=mapnik&marker={{ lat }},{{ lon }}">
+    </iframe>
+</body>
+</html>
