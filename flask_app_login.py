@@ -181,4 +181,4 @@ def home():
 # --------------------------------------------------
 if __name__ == "__main__":
     init_db()  # <-- CRUCIAL CHANGE
-    app.run(host="0.0.0.0", port=5555, ssl_context="adhoc")
+    app.run(host="0.0.0.0", port=5556, ssl_context="adhoc")
